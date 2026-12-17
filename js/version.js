@@ -1,2 +1,2 @@
 // Numéro de version affiché dans Réglages. Doit être identique à VERSION dans sw.js.
-export const APP_VERSION = '1.2.0';
+export const APP_VERSION = '1.3.0';

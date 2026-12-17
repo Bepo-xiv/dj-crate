@@ -385,7 +385,10 @@ test('morceaux valides, sans notes', () => {
   ok(ts.every(t => t.bpm === 0 || (t.bpm >= 60 && t.bpm <= 200)));
   ok(ts.every(t => t.key === '' || ALL_KEYS.includes(t.key)));
   ok(ts.every(t => t.notes === ''));
-  ok(ts.every(t => t.energy >= 1 && t.energy <= 10));
+  // Playlist REMIX volontairement non estimée : seuls ses morceaux peuvent être sans énergie.
+  const remix = new Set(packTracks('remix').map(t => t.id));
+  ok(PACKS.flatMap(p => packTracks(p.id)).every(t => (t.energy >= 1 && t.energy <= 10) || remix.has(t.id)));
+  ok(ts.every(t => t.artist.toLowerCase() !== 'rekordbox')); // boucles d'exemple Rekordbox écartées
 });
 test('tous les packs ensemble : aucun doublon, rechargement sans effet', () => {
   const all = PACKS.flatMap(p => packTracks(p.id));
