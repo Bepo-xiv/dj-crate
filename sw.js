@@ -1,6 +1,6 @@
 // Service worker : met toute l'app en cache pour un fonctionnement 100 % hors ligne.
 // À CHAQUE MISE À JOUR de l'app, change ce numéro (et celui de js/version.js) :
-const VERSION = '1.3.0';
+const VERSION = '1.3.1';
 
 const CACHE = 'dj-crate-' + VERSION;
 const FILES = [

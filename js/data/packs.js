@@ -665,7 +665,7 @@ export const PACK_ROWS = [
 ["Judas (Hardstyle)","PXSEIDON","Tech",151,170,"5A",9],
 ["Where Have You Been (Hardstyle)","PXSEIDON","Tech",102,175,"9A",9],
 ["E.T. (Hardstyle)","PXSEIDON & Pharaoh","Tech",104,169.98,"4A",9],
-["Theodora x Niska & Ninho - Miss kitoko x Elle a mal (Shad Hottaboy transition)","Shad Hottaboy","Rap",235,149.99,"11A",0],
+["Theodora x Niska & Ninho - Miss kitoko x Elle a mal (Shad Hottaboy transition)","Shad Hottaboy","Rap",235,149.99,"11A",8],
 ["Avicii - The Nights (BassWar Hardstyle Remix)(Massive Rühl Zyzz Nightcore_edit) [1215124546]","Gavin","Tech",230,158.73,"5A",9],
 ["Dark Horse (Hardstyle)","PXSEIDON","Tech",108,170,"3A",9],
 ["Diamonds (MIDA Hardstyle Remix)","Rihanna","Tech",203,155,"5B",8],
@@ -679,7 +679,6 @@ export const PACK_ROWS = [
 ];
 
 export const PACKS = [
-{"id":"remix","name":"REMIX","idx":[136,141,424,452,458,459,460,595,664]},
 {"id":"latino","name":"Latino","idx":[12,68,69,70,71,72,73,80,81,82,83,84,137,169,170,171,172,173,176,179,388]},
 {"id":"annees-2010","name":"Années 2010","idx":[212,213,215,267,280,281,368,373,374,579,580,581]},
 {"id":"tech","name":"Tech","idx":[604,605,606,607,608,609,610,611,612,613,614,615,616,617,618,619,620,621,622,623,624,625,626,627,628,629,630,631,632,633,634,635,654,655,656,657,658,661,662,663,665,666,667,668,669,674]},
